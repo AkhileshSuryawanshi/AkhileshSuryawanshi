@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Akhilesh Suryawanshi 👋
 
-<!--
-**AkhileshSuryawanshi/AkhileshSuryawanshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Electronics & Telecommunication Engineer
 
-Here are some ideas to get you started:
+### Skills
+- C++
+- Python
+- Embedded Systems
+- FPGA (Verilog)
+- ESP32
+- Git & GitHub
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- FPGA Handwritten Digit Recognition
+- IMD Early Warning System
+- ESP32 IoT Monitoring System
+
+### Currently Learning
+- Data Structures & Algorithms
+- Embedded Linux
+- Advanced FPGA Design
+
+📫 LinkedIn: (Add your LinkedIn link here)
